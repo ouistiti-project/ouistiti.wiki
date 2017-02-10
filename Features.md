@@ -1,6 +1,7 @@
- 1) Multi HTTP versions: The server configuration may set the version
-  of HTTP to response: HTTP/0.9 HTTP/1.0 HTTP/1.1 .
-  HTTP/2.0 may be possible with a future modules.
+ *Multi HTTP versions:
+ The server configuration may set the version
+ of HTTP to response: HTTP/0.9 HTTP/1.0 HTTP/1.1 .
+ HTTP/2.0 may be possible with a future modules.
 
  2) Keep Alive connection: The client connection may be keep between
  several request.
