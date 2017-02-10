@@ -4,9 +4,9 @@ Ouistiti - Small HTTP server
 The main goal of Ouistiti is a very small HTTP server to be embedded into
 very small devices.
 
- all features statically linked:   47ko
- with the features as modules: 33ko
- in embedded configuration:    29ko
+ all features statically linked:   47ko  
+ with the features as modules: 33ko  
+ in embedded configuration:    29ko  
 
 libhttpserver
 =============
