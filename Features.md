@@ -20,5 +20,5 @@ CGI scripts may be call from the client.
 The server may run "webmin".
 
 ### Authentication: 
-to do
-
+Basic authentication is available for only one account.  
+New authentication rules may be implemented in the future.
